@@ -1,0 +1,3 @@
+prod/ = production-ready static tree (Sites v8 / 92ce934). Indexable robots + sitemap + canonicals.
+dist/ = staging noindex mirror (facility-services). Do not publish prod with staging slug.
+Custom domain / B4 cutover NOT applied from this tree alone.

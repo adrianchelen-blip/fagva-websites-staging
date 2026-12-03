@@ -1,0 +1,23 @@
+/* Static catalog guides share the site's type, palette and navigation. */
+.catalog-seo-links{display:flex;flex-wrap:wrap;gap:.45rem .65rem;margin:.75rem 0 1.1rem}
+.catalog-seo-links a,.seo-related a{display:inline-flex;align-items:center;min-height:2.75rem;padding:.45rem .75rem;border:1px solid #b4cadc;border-radius:.45rem;color:#143654;background:#fff;font-weight:650;text-decoration:underline;text-underline-offset:.16em}
+.seo-landing{max-width:70rem;margin-inline:auto;padding-top:1.25rem;padding-bottom:3rem;color:#14263c}
+.seo-crumb{display:flex;gap:.45rem;flex-wrap:wrap;align-items:center;font-size:.95rem;margin-bottom:1.15rem}
+.seo-crumb a,.seo-landing section a{color:#164a79;text-decoration:underline;text-underline-offset:.16em}
+.seo-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(1rem,3vw,3rem);align-items:center;padding:clamp(1rem,3vw,2rem);background:#eaf3f9;border:1px solid #c2d4e2;border-radius:1rem}
+.seo-intro .eyebrow{color:#315472;margin:0 0 .55rem}
+.seo-intro h1{margin:0 0 .75rem;font-size:clamp(1.85rem,5vw,3.3rem);line-height:1.04;color:#123153}
+.seo-intro p:not(.eyebrow){max-width:43ch;line-height:1.55;margin:0 0 1rem}
+.seo-images{display:flex;gap:.65rem;min-width:0}
+.seo-figure{flex:1 1 0;min-width:0;margin:0;padding:.55rem;background:#fff;border:1px solid #cad8e5;border-radius:.6rem}
+.seo-figure img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.seo-figure figcaption{padding:.4rem .125rem 0;color:#354d63;font-size:.875rem}
+.seo-landing section,.seo-related{margin-top:2rem}
+.seo-landing h2{font-size:clamp(1.25rem,3vw,1.8rem);line-height:1.22;margin:0 0 .75rem}
+.seo-landing section p{max-width:76ch;line-height:1.6}
+.seo-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.75rem;margin:0}
+.seo-options div{padding:.9rem;background:#f1f6fa;border-radius:.65rem;border:1px solid #d0dfeb}
+.seo-options dt{font-weight:750}.seo-options dd{margin:.3rem 0 0;line-height:1.5}
+.seo-related ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.55rem}
+.catalog-seo-links a:focus-visible,.seo-landing a:focus-visible{outline:3px solid #154b7a;outline-offset:3px}
+@media(max-width:700px){.seo-intro{grid-template-columns:minmax(0,1fr)}.seo-landing .seo-intro h1{max-width:20ch}.seo-crumb{gap:.3rem}.seo-figure figcaption{font-size:.8rem}}
