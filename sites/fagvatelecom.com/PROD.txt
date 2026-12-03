@@ -1,0 +1,4 @@
+prod/ = production-ready static tree (Sites v16 / b2c4c0a). Indexable robots + sitemap + canonicals.
+dist/ = staging noindex mirror (telecom-catalog). Do not publish prod with staging slug.
+HARD GATE before B4: telecom brand-photo QA (professional + FAGVA Telecom logo-in-asset) still open.
+Custom domain / B4 cutover NOT applied from this tree alone.
