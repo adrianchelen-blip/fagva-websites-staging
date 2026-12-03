@@ -1,0 +1,32 @@
+/* Dedicated service pages and the two homepage entry points. */
+.audience-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:18px 5%;background:#eef2e9;border-top:1px solid #dce1d5}
+.audience-paths a{display:grid;gap:3px;align-content:center;min-height:54px;min-width:0;padding:11px 14px;border:1px solid #d1dbce;border-radius:5px;background:#f8f8f2;color:#194e37}
+.audience-paths a:hover{border-color:#62816b;text-decoration:underline}
+.audience-paths a span{font-size:.9rem;color:#385344}
+.service-page{max-width:1080px;margin:auto;padding:clamp(1.4rem,4.5vw,3.4rem) 5%}
+.service-page h1{font-size:clamp(2.1rem,5vw,3.15rem);white-space:normal}
+.service-page h2{margin:0 0 .5rem;font-size:clamp(1.47rem,3vw,2rem)}
+.service-page p{margin:.55rem 0 1rem}
+.service-page .eyebrow{margin:.6rem 0 .55rem;color:#405c4b;font-size:.78rem}
+.service-page .lead{max-width:62ch;font-size:1.05rem}
+.service-page .breadcrumb{font-size:.9rem;color:#385344;margin:0 0 1.02rem}
+.service-page .breadcrumb a,.service-contact a:not(.button){text-decoration:underline;text-underline-offset:.16em}
+.service-page .detail-blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem;margin:1.15rem 0}
+.service-page .detail-blocks article{min-width:0;padding:1rem 1.05rem;border:1px solid #d1dbce;border-radius:.45rem;background:#fff}
+.service-page .detail-blocks h2{font-size:clamp(1.25rem,2.5vw,1.65rem)}
+.service-page .detail-blocks p{margin:0}
+.service-page .site-figure{max-width:760px;margin:1.1rem 0}
+.service-page .site-figure img{display:block;width:100%;height:auto;border-radius:.45rem}
+.service-page .site-figure figcaption{margin-top:.35rem;color:#385344;font-size:.83rem}
+.service-contact{padding:1rem 1.1rem;margin-top:1rem;border:1px solid #d1dbce;border-radius:.55rem;background:#e8efe5}
+.service-contact .actions{display:flex;align-items:center;gap:.4rem .95rem;flex-wrap:wrap}
+.service-contact .actions a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.service-subnav{flex-wrap:wrap;gap:.3rem 1.05rem}
+.service-subnav a[aria-current=page]{text-decoration:underline;text-underline-offset:.18em}
+.service-subnav a,.service-header .outline{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:700px){.service-subnav{justify-content:flex-start}.service-page .detail-blocks{grid-template-columns:1fr}.audience-paths{padding:14px 6%}.service-page{padding-inline:6%}}
+@media(max-width:365px){.audience-paths{grid-template-columns:1fr}}
+
+.roofing-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1rem,4vw,3rem);align-items:center;padding:clamp(1rem,4vw,2.5rem);background:#eef1e9;border:1px solid #dce1d5;border-radius:8px;scroll-margin-top:80px}
+.roofing-feature figure{margin:0}.roofing-feature img{display:block;width:100%;height:auto;border-radius:5px}.roofing-feature figcaption{margin:.55rem 0 0;font-size:.8125rem;color:#546359}.roofing-feature .button{margin-top:.25rem}
+@media(max-width:680px){.roofing-feature{grid-template-columns:1fr}}
