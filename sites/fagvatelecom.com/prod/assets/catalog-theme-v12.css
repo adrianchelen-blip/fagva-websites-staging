@@ -37,7 +37,8 @@ h1,h2{margin:0;color:var(--ink);line-height:1.15;letter-spacing:-.03em;text-wrap
 .hero-copy>p:not(.eyebrow,.hero-lead){color:var(--text);margin:0 0 1.2rem;max-width:45ch}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.45rem .9rem;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--teal);color:#fff;border-radius:.6rem;padding:.58rem 1.05rem;text-align:center;font-weight:730;text-decoration:none;line-height:1.3}
-.btn:hover{background:var(--teal-hover)}
+a.btn:link,a.btn:visited,a.btn:hover,a.btn:focus,a.btn:focus-visible,a.btn:active{color:#fff;text-decoration:none}
+.btn:hover,.btn:focus-visible{background:var(--teal-hover)}
 .explore-link{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:700}
 .explore-link:hover{text-decoration:underline}
 .promo{background:#e6efe6;border-bottom:1px solid #d8e5d9}
